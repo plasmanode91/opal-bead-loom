@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Opal Bead Loom</string>
+    <string name="app_title">OPAL BEAD LOOM</string>
+
+    <string name="splash_tagline">THREAD THE PATTERN</string>
+    <string name="loading">LOADING</string>
+
+    <string name="menu_tagline">FIVE WARP LINES. ONE BEAD AT A TIME.</string>
+    <string name="menu_hint">PICK A SLOT, SLIDE A RACK, DROP</string>
+    <string name="play">PLAY</string>
+    <string name="patterns">PATTERNS</string>
+    <string name="rules">RULES</string>
+    <string name="guide_on">GUIDE ON</string>
+    <string name="guide_off">GUIDE OFF</string>
+    <string name="state_guide_on">Target beads are shown on the loom</string>
+    <string name="state_guide_off">Target beads are hidden</string>
+
+    <string name="stat_best_accuracy">BEST ACCURACY</string>
+    <string name="stat_patterns_woven">PATTERNS WOVEN</string>
+    <string name="stat_accuracy">ACCURACY</string>
+    <string name="stat_beads_used">BEADS USED</string>
+    <string name="stat_best_streak">BEST STREAK</string>
+    <string name="stat_warp_lines">WARP LINES</string>
+    <string name="stat_patterns_open">PATTERNS OPEN</string>
+    <string name="value_percent">%1$d%%</string>
+    <string name="value_fraction">%1$d/%2$d</string>
+
+    <string name="patterns_title">PATTERNS</string>
+    <string name="patterns_empty">WEAVE THE FIRST PATTERN TO OPEN THE REST</string>
+    <string name="patterns_hint">REACH 80%% ACCURACY TO OPEN THE NEXT PATTERN</string>
+    <string name="pattern_budget">BUDGET %1$d</string>
+    <string name="pattern_best">BEST %1$d%%</string>
+    <string name="pattern_open">OPEN</string>
+    <string name="pattern_locked">UNLOCK AT 80%%</string>
+
+    <string name="pattern_dawn_lattice">Dawn Lattice</string>
+    <string name="pattern_river_chevron">River Chevron</string>
+    <string name="pattern_moth_wing">Moth Wing</string>
+    <string name="pattern_harvest_zigzag">Harvest Zigzag</string>
+    <string name="pattern_tidal_diamond">Tidal Diamond</string>
+    <string name="pattern_night_bloom">Night Bloom</string>
+
+    <string name="game_hint">TAP A SLOT, SLIDE A RACK, THEN DROP</string>
+    <string name="beads_counter">BEADS %1$d/%2$d</string>
+    <string name="queue_label">NEXT</string>
+    <string name="rack_label">RACK %1$d</string>
+    <string name="slot_number">%1$d</string>
+    <string name="drop">DROP</string>
+    <string name="flip">FLIP</string>
+    <string name="state_selected">Selected entry slot</string>
+    <string name="state_not_selected">Not selected</string>
+
+    <string name="outcome_complete">WEAVE COMPLETE</string>
+    <string name="outcome_torn">LOOM TORN</string>
+    <string name="outcome_spent">BEADS SPENT</string>
+    <string name="unlock_line">%1$s UNLOCKED</string>
+    <string name="result_best">BEST ON THIS PATTERN %1$d%%</string>
+    <string name="play_again">DROP AGAIN</string>
+    <string name="menu">MENU</string>
+
+    <string name="rules_title">HOW THE LOOM WORKS</string>
+    <string name="rules_step_one">1. Pick an entry slot from one to five. The bead is released there.</string>
+    <string name="rules_step_two">2. Slide a peg rack left or right before you drop. Every peg of that rack moves together and the fall changes.</string>
+    <string name="rules_step_three">3. The bead threads onto the lowest free place of the warp line it reaches. A wrong colour still threads and costs one flaw. Three flaws tear the loom.</string>
+    <string name="rules_step_four">4. Tap FLIP to read the pattern from the back of the loom at any time.</string>
+    <string name="rules_legend">VIOLET, ROSE AND TEAL ARE THE THREE BEAD COLOURS</string>
+    <string name="close">CLOSE</string>
+
+    <string name="pause_title">WEAVE PAUSED</string>
+    <string name="pause_beads_left">%1$d beads are still on the bench.</string>
+    <string name="resume">RESUME</string>
+
+    <string name="cd_logo">Loom emblem</string>
+    <string name="cd_back_to_menu">Back to menu</string>
+    <string name="cd_pause">Pause the weave</string>
+    <string name="cd_slot">Entry slot %1$d</string>
+    <string name="cd_slide_left">Slide rack %1$d left</string>
+    <string name="cd_slide_right">Slide rack %1$d right</string>
+    <string name="cd_flaws">%1$d flaws of %2$d</string>
+    <string name="cd_row_locked">Row locked by the heddle</string>
+    <string name="cd_falling_bead">Falling bead</string>
+    <string name="cd_next_bead">Next bead</string>
+    <string name="cd_locked_pattern">Locked pattern</string>
+</resources>
